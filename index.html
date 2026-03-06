@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Document</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="jost">
+
+  <!------ NAVBAR --------->
+  <nav class="navbar navbar-expand-lg p-2 align-items-center sticky-top bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand navbar-tytul cormorant-garamond" href="#home">JOHN DIVER</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#idNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="idNavbar">
+        <div class="navbar-nav text-center">
+          <a class="nav-link navbar-link mx-3" href="#home">Home</a>
+          <a class="nav-link navbar-link mx-3" href="#about">About</a>
+          <a class="nav-link navbar-link mx-3" href="#gallery">Gallery</a>
+          <a class="nav-link navbar-link mx-3" href="#pricing">Pricing</a>
+          <a class="nav-link navbar-link mx-3" href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+
+  </nav>
+
+
+  <!-------- HERO ---------->
+  <header id="home">
+    <div id="hero-overlay" class="text-center text-white d-flex align-items-center justify-content-center">
+      <div class="text-center">
+        <h1 class="display-1 cormorant-garamond">JOHN DIVER</h1>
+        <h2 class="display-6">Capturing the soul of style</h2>
+        <a href="#gallery" class="btn btn-warning mt-4">View Portfolio</a>
+      </div>
+    </div>
+  </header>
+
+
+  <!------ ABOUT -------->
+  <section id="about">
+    <div class="container p-3 mt-4">
+      <div class="row justify-content-center align-items-center g-5">
+        <div class="col-12 col-md-6">
+          <div class="polaroid rotate-left">
+            <img src="img/1.jpg" alt="about-1">
+          </div>
+
+          <div class="polaroid rotate-right">
+            <img src="img/2.jpg" alt="about-2">
+          </div>
+
+          <div class="polaroid rotate-slight">
+            <img src="img/3.jpg" alt="about-3">
+          </div>
+        </div>
+
+
+        <div class="col-12 col-md-6">
+          <h2 class="cormorant-garamond about text-center">About me</h2>
+          <p class="mt-5 about-text">Born in Milan, raised between the pages of Vogue and Harper's Bazaar.
+            His work is defined by raw elegance <br/>- stripping fashion down to its purest emotional core.
+            With over 8 years shooting for international magazines, John brings a cinematic eye to every frame.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!------- GALLERY --------->
+  <section id="gallery">
+    <div class="container">
+      <h2 class="text-center display-2 cormorant-garamond my-5 section-title">Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="img/gallery1.jpg" alt="gallery-1"></div>
+        <div class="gallery-item duze"><img src="img/gallery2.jpg" alt="gallery-2"></div>
+        <div class="gallery-item"><img src="img/gallery3.jpg" alt="gallery-3"></div>
+        <div class="gallery-item"><img src="img/gallery4.jpg" alt="gallery-4"></div>
+        <div class="gallery-item duze"><img src="img/gallery5.webp" alt="gallery-5"></div>
+        <div class="gallery-item"><img src="img/gallery6.webp" alt="gallery-6"></div>
+        <div class="gallery-item"><img src="img/gallery7.jpg" alt="gallery-7"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-------- PRICING ----------->
+  <section id="pricing" class="mt-5">
+    <div class="container">
+      <h2 class="text-center display-2 mt-5 cormorant-garamond section-title">Pricing</h2>
+      <div class="row mt-5">
+        <div class="col-12 col-sm-6 col-md-4 mb-3">
+          <div class="card h-100 karta shadow ">
+            <img src="img/pricing-1.jpg" class="card-img-top" alt="pricing-1">
+            <div class="card-body">
+              <h5 class="card-title">Basic Shot - 800 PLN</h5>
+              <ul class="card-text list-unstyled">
+                <li class="list-group-item">2-hour studio session</li>
+                <li class="list-group-item">10 retouched photos</li>
+                <li class="list-group-item">Online gallery access</li>
+                <li class="list-group-item">5-day delivery</li>
+              </ul>   
+              <a href="#" class="btn btn-warning">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-12 col-sm-6 col-md-4 mb-3">
+          <div class="card h-100 karta karta-featured shadow">
+            <img src="img/pricing-2.jpg" class="card-img-top" alt="pricing-2">
+            <div class="card-body">
+              <h5 class="card-title">Full Frame - 1800 PLN</h5>
+              <ul class="card-text list-unstyled">
+                <li class="list-group-item">5-hour studio session</li>
+                <li class="list-group-item">30 retouched photos</li>
+                <li class="list-group-item">Online gallery access</li>
+                <li class="list-group-item">RAW files included</li>
+                <li class="list-group-item">3-day delivery</li>
+              </ul>   
+              <a href="#" class="btn btn-warning">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-12 col-sm-6 col-md-4 mb-3">
+          <div class="card h-100 karta shadow">
+            <img src="img/pricing-3.jpg" class="card-img-top" alt="pricing-3">
+            <div class="card-body">
+              <h5 class="card-title">Premium Vision - 3500 PLN</h5>
+              <ul class="card-text list-unstyled">
+                <li class="list-group-item">Full day studio session</li>
+                <li class="list-group-item">Unlimited retouched photos</li>
+                <li class="list-group-item">Online gallery access</li>
+                <li class="list-group-item">RAW files included</li>
+                <li class="list-group-item">Hair & makeup included</li>
+                <li class="list-group-item">Styled by professional stylist</li>
+                <li class="list-group-item">20-page printed portfolio</li>
+                <li class="list-group-item">2-day delivery</li>
+              </ul>   
+              <a href="#" class="btn btn-warning">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+    
+      </div> 
+    </div>
+  </section>
+
+
+  <!-------- CONTACT ---------->
+  <section id="contact">
+    <div class="container">
+      <h2 class="text-center display-2 mt-5 cormorant-garamond section-title">Contact</h2>
+      
+      <form class="my-5 p-4 shadow border border-1 rounded-3 mx-auto" style="max-width: 400px" >
+        <div class="mb-3">
+          <label for="imie" class="form-label">Name</label>
+          <input id="imie" class="form-control" type="text">
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input id="email" class="form-control" type="email">
+        </div>
+
+        <div class="mb-3">
+          <label for="wiadomosc" class="form-label">Message</label>
+          <textarea id="wiadomosc" class="form-control" rows="5"></textarea>
+        </div>
+
+        <div class="text-center">
+          <button id="wyslij" class="btn btn-warning" type="button">Send</button>
+        </div>
+        
+        <p id="komunikat" class="text-center mt-4"></p>
+
+      </form>
+
+      <div class="icons text-center">
+        <p><i class="bi bi-telephone"></i> +48 123 456 789</p>
+        <p><i class="bi bi-envelope"></i> john@johndiver.com</p>
+        <p><i class="bi bi-geo-alt"></i> Milan, Italy</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="text-center">
+      <p class="lead">&copy; Xen's Product. All rights reserved</p>
+    </div>
+    
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
